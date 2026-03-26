@@ -1,0 +1,7 @@
+{
+  "name": "Guwahati Heights",
+  "description": "Premium rooftop restaurant and lounge in Guwahati offering aesthetic dining, signature cocktails, and stunning city views.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
